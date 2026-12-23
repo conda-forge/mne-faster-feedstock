@@ -18,11 +18,12 @@ requirements:
   host:
     - python {{ python_min }}
     - pip
-    - setuptools
+    - setuptools >=61.0
   run:
     - python >={{ python_min }}
     - numpy
-    - mne-base
+    - scipy
+    - mne-base >=1.6
 
 test:
   imports:
