@@ -9,6 +9,8 @@ Package license: BSD-3-Clause
 
 Summary: This implements the FASTER pipeline using MNE-Python
 
+Development: https://github.com/wmvanvliet/mne-faster
+
 Current build status
 ====================
 
